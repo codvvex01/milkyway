@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "hyg": 83955,
+    "gcns": 26135,
+    "systems": 4516,
+    "planets": 6073,
+    "featured": 51
+  },
+  "inputs": {
+    "HYG": {
+      "url": "https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v41.csv",
+      "sha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd"
+    },
+    "HipDat2": {
+      "url": "https://vizier.cfa.harvard.edu/ftp/cats/I/311/hip2.dat.gz",
+      "sha256": "8e624f843d4254a9b7c2e8dda8e3158dbe825bf98f6bf3dbbae7f0d0b73d6858"
+    },
+    "gcns50": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cparallax%2Cparallax_error%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cruwe%2Cadoptedrv%2Cadoptedrv_error%2Cradial_velocity_is_valid%2Cwd_prob%2Cdist_16%2Cdist_50%2Cdist_84+FROM+external.gaiaedr3_gcns_main_1+WHERE+dist_50%3C0.05+AND+gcns_prob%3E0.95",
+      "sha256": "d8084685c0ddd85a719336f3a40312b5952e3e687171346ea6bc10768b901aa7"
+    },
+    "ExoplanetData": {
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+*+from+pscomppars&format=csv",
+      "sha256": "88a660cf704d63a54557d40a594fb52bba8cf78495a8048d862184d6ef732267"
+    }
+  }
+}
